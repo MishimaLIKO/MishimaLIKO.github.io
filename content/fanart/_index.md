@@ -1,3 +1,3 @@
 +++
-title = "同人（fanart）"
+title = "FanArt"
 +++
