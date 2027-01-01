@@ -34,7 +34,5 @@ params:
   
   # 導覽列連結（英文）
   links:
-    - name: About
-      path: /about
     - name: Search
       path: /search
