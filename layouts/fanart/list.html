@@ -1,0 +1,23 @@
+{{ define "main" }}
+<section class="fanart" lang="zh-Hant">
+  <h1>{{ .Title }}</h1>
+  {{ range .RegularPages.GroupByDate "2006" }}
+    <h2>{{ .Key }}</h2>
+    <ul>
+      {{ range .Pages }}
+      <li>
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "01.02" }}</time>
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      </li>
+      {{ end }}
+    </ul>
+  {{ end }}
+</section>
+<style>
+.fanart h1{font-size:1.5rem;margin-bottom:2rem}
+.fanart h2{font-size:1.15rem;margin:2rem 0 .5rem}
+.fanart ul{list-style:none;margin:0;padding:0}
+.fanart li{display:flex;gap:1rem;line-height:1.65;padding:.7rem 0;border-bottom:1px solid #8883}
+.fanart time{font-size:.9rem;font-variant-numeric:tabular-nums;opacity:.8}
+</style>
+{{ end }}
